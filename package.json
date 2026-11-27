@@ -1,0 +1,17 @@
+{
+  "name": "gaming-order-invoice-pdf",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types src/receipt_sender.ts",
+    "test": "node --experimental-strip-types --test src/receipt_sender.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "zod": "^3.23.0"
+  }
+}
